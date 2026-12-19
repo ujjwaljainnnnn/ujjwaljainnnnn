@@ -20,30 +20,11 @@ Computing & IT at **RIT Dubai** · Finance minor · Class of 2028
 
 ## 🚀 Now building
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### 🍽️ Ahlan: guest-return platform for UAE restaurants & cafés
 
-### 🍽️ Ahlan
-**Guest-return platform for UAE restaurants & cafés**
-
-Turns a one-time diner into a regular: table QR → next-visit offer → AI chat menu → order → review request → automated birthday, win-back and bring-a-friend follow-ups.
+Most diners visit once and never come back. Ahlan turns a one-time diner into a regular: table QR → next-visit offer → AI chat menu → order → review request → automated birthday, win-back and bring-a-friend follow-ups.
 
 `SaaS` · `Hospitality` · `AI` · **Status:** in development, talking to first restaurants
-
-</td>
-<td width="50%" valign="top">
-
-### 🧠 Cortex
-**AI knowledge & operations platform for companies**
-
-Ask your company's documents a question and get a cited answer, a confidence score and a warning when the source is out of date. No more digging through drives and chats.
-
-`B2B` · `RAG` · `Claude API` · **Status:** building
-
-</td>
-</tr>
-</table>
 
 ## 🏛️ Research
 
