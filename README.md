@@ -62,7 +62,7 @@ Most diners visit once and never come back. Ahlan turns a one-time diner into a 
   <img src="https://skillicons.dev/icons?i=py,ts,js,react,nextjs,tailwind,supabase,postgres,html,css,git&perline=11" alt="Python, TypeScript, JavaScript, React, Next.js, Tailwind, Supabase, PostgreSQL, HTML, CSS, Git" />
 </p>
 
-**Also:** RAG & information retrieval · Claude API · pandas / NumPy · Expo (React Native) · UX research & prototyping · financial & managerial accounting
+**Also:** pandas / NumPy · Expo (React Native) · UX research & prototyping · financial & managerial accounting
 
 <br />
 
