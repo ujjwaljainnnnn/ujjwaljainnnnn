@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>Ujjwal Jain</h1>
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=30&duration=3000&pause=1200&color=10B981&center=true&vCenter=true&width=760&height=56&lines=Hi%2C+I'm+Ujjwal+Jain;Founder+%C2%B7+Builder+%C2%B7+Dubai;I+build+AI+products+for+real+businesses" alt="Ujjwal Jain" />
 
 ### Student founder building AI products for businesses in the UAE
 
