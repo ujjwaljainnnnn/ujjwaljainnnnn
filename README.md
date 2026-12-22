@@ -34,7 +34,6 @@ Most diners visit once and never come back. Ahlan turns a one-time diner into a 
 
 | Project | What it does | Built with |
 |---|---|---|
-| 🏃 [**Strider**](https://github.com/ujjwaljainnnnn/Strider---Gamified-Fitness-Platform) | Running, gamified: claim real map territory as you run and defend it in real time | Next.js · Supabase · Expo |
 | 🔗 [**Linkora**](https://github.com/ujjwaljainnnnn/Linkora) | Natural-language people search with warm-intro paths through your network | Next.js · TypeScript |
 | 🎙️ [**JARVIS**](https://github.com/ujjwaljainnnnn/jarvisassistant) | My own desktop voice assistant with an animated web UI | Python · JavaScript |
 
